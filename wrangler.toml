@@ -39,9 +39,9 @@ orm_log = false
 name = "EMAIL"
 
 # 附件存 R2 时再添加。
-[[r2_buckets]]
-binding = "r2"
-bucket_name = "xi-mail"
+# [[r2_buckets]]
+# binding = "r2"
+# bucket_name = "xi-mail"
 
 [build]
 command = "npm --prefix mail-worker install && npm --prefix mail-view install && npm --prefix mail-view run build"
