@@ -14,6 +14,9 @@ binding = "db"
 [[kv_namespaces]]
 binding = "kv"
 
+[ai]
+binding = "AI"
+
 # 静态资源（一体化部署）。前后端分离时可注释整个 [assets]。
 [assets]
 binding = "assets"
