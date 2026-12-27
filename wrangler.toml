@@ -1,4 +1,4 @@
-# Git 界面部署读取仓库根目录这份配置。
+## Git 界面部署读取仓库根目录这份配置。
 # Path、Build command 留空；Deploy command 保持默认 npx wrangler deploy。
 name = "xi-mail"
 main = "mail-worker/src/index.js"
